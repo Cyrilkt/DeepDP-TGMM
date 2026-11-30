@@ -1,0 +1,26 @@
+# Python 3.9 dependency profile.
+# Install PyTorch/torchvision first from the appropriate PyTorch wheel index.
+torch==1.11.0
+torchvision==0.12.0
+pytorch-lightning==1.2.10
+torchmetrics==0.2.0
+numpy==1.23.5
+scipy==1.10.1
+scikit-learn==1.0.2
+pandas==1.5.3
+matplotlib==3.5.3
+seaborn==0.11.2
+Pillow==9.5.0
+joblib==1.1.0
+kmeans-pytorch==0.3
+munkres==1.1.4
+umap-learn==0.5.2
+numba==0.57.1
+llvmlite==0.40.1
+pynndescent==0.5.10
+tqdm==4.63.0
+fsspec==2023.9.2
+tensorboard==2.14.0
+protobuf==4.24.4
+PyYAML==6.0.1
+psutil>=5.8,<6

@@ -1,0 +1,3 @@
+# Optional only: remote logging and FAISS routines (not used by the main PyTorch KMeans).
+neptune-client==0.16.1
+faiss-cpu==1.7.4

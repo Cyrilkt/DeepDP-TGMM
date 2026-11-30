@@ -1,0 +1,1926 @@
+{
+  "source_zip": "DeepDP_TGMM_PAPER_EMBEDDINGS_12.zip",
+  "files": {
+    "pretrained_embeddings/paper_v1/byol/cifar10/balanced/train_data.pt": {
+      "bytes": 25601240,
+      "sha256": "53506bc96ffbc8193e5ee33bb2b5a0ec868a32a3465946e9f7f7cc78caa7c937",
+      "compressed_bytes": 23753996
+    },
+    "pretrained_embeddings/paper_v1/byol/cifar10/balanced/train_labels.pt": {
+      "bytes": 401230,
+      "sha256": "c2fb9db9198e7d9e7763ff0f9dc59fc44e0b530a940722c50324088ce35b37e3",
+      "compressed_bytes": 37652
+    },
+    "pretrained_embeddings/paper_v1/byol/cifar10/balanced/test_data.pt": {
+      "bytes": 5121230,
+      "sha256": "25b29c758c19027026bdba5595034030a891cbb1657ca017cdebd7974bf5764f",
+      "compressed_bytes": 4757320
+    },
+    "pretrained_embeddings/paper_v1/byol/cifar10/balanced/test_labels.pt": {
+      "bytes": 81220,
+      "sha256": "3c6aab96a81cda5772d73939e218227d35ee739ea4628e360f0446befee385bf",
+      "compressed_bytes": 8244
+    },
+    "pretrained_embeddings/paper_v1/byol/cifar10/imbalanced/train_data.pt": {
+      "bytes": 19621035,
+      "sha256": "058d8dc59ec489e5c7b31921271d7453e317ff8e3ca879444e1e207d311c8440",
+      "compressed_bytes": 18205312
+    },
+    "pretrained_embeddings/paper_v1/byol/cifar10/imbalanced/train_labels.pt": {
+      "bytes": 307765,
+      "sha256": "0d12bbabf36459cb74a094cd7b48b96a69485ff46632e75312b0a05edc04feda",
+      "compressed_bytes": 28635
+    },
+    "pretrained_embeddings/paper_v1/byol/cifar10/imbalanced/test_data.pt": {
+      "bytes": 3924646,
+      "sha256": "073ed00264a9c9b5596112e69f666a3932b135133a1d520ce91bcc941c5c620c",
+      "compressed_bytes": 3645906
+    },
+    "pretrained_embeddings/paper_v1/byol/cifar10/imbalanced/test_labels.pt": {
+      "bytes": 62448,
+      "sha256": "eab847f83541bebbf055e88fdd7489b1ad7e0ab26179a864fa841de159cd1630",
+      "compressed_bytes": 6390
+    },
+    "pretrained_embeddings/paper_v1/simsiam/cifar20/balanced/train_data.pt": {
+      "bytes": 25601240,
+      "sha256": "2d25074b6a854b4f15e6b0fa182fc18ec25a007eda992d3243586d0df7872c50",
+      "compressed_bytes": 23840028
+    },
+    "pretrained_embeddings/paper_v1/simsiam/cifar20/balanced/train_labels.pt": {
+      "bytes": 401230,
+      "sha256": "007090b416ad3a6d6965afa5d5559eac5f3b84020e99f0e2c25323caba34073f",
+      "compressed_bytes": 46091
+    },
+    "pretrained_embeddings/paper_v1/simsiam/cifar20/balanced/test_data.pt": {
+      "bytes": 5121230,
+      "sha256": "e29fcb5655e9cfa63c86116984a96472ebdeff78b61ee77ae6d660d24aec7e1d",
+      "compressed_bytes": 4769752
+    },
+    "pretrained_embeddings/paper_v1/simsiam/cifar20/balanced/test_labels.pt": {
+      "bytes": 81220,
+      "sha256": "e4d4e57f470b85c36aba8016da1029214bf4cf78c68fe4662fe9c683208c7304",
+      "compressed_bytes": 10018
+    },
+    "pretrained_embeddings/paper_v1/simsiam/cifar20/imbalanced/train_data.pt": {
+      "bytes": 16811582,
+      "sha256": "95f23362c3202dd1ca8368bfef20172956d6262d7f985f28144812c306bec29d",
+      "compressed_bytes": 15657076
+    },
+    "pretrained_embeddings/paper_v1/simsiam/cifar20/imbalanced/train_labels.pt": {
+      "bytes": 264268,
+      "sha256": "ea1e6f3cafa70bac8bf947f417e9a161220ba3751b8fe3fdec45cfc3cf011023",
+      "compressed_bytes": 29706
+    },
+    "pretrained_embeddings/paper_v1/simsiam/cifar20/imbalanced/test_data.pt": {
+      "bytes": 3361847,
+      "sha256": "eb1257db9ef81022b99013b98df90d984cdf936175135b9dacc2ba42c4d36084",
+      "compressed_bytes": 3131361
+    },
+    "pretrained_embeddings/paper_v1/simsiam/cifar20/imbalanced/test_labels.pt": {
+      "bytes": 54085,
+      "sha256": "e522523c9bbb9c4c6863d32a38eefd183e02c47fb1d46d18282c4aabd1756c23",
+      "compressed_bytes": 6794
+    },
+    "pretrained_embeddings/paper_v1/simsiam/imagenet10/balanced/train_data.pt": {
+      "bytes": 6657240,
+      "sha256": "0b00b7e85575a70973e1a50c35dbfd375c8efa5f4c1eac04638894e9dc42cc85",
+      "compressed_bytes": 6281314
+    },
+    "pretrained_embeddings/paper_v1/simsiam/imagenet10/balanced/train_labels.pt": {
+      "bytes": 105230,
+      "sha256": "2fd2c8c540332f174b4e99b7af5b92955681f97f1bed5f7f9e0adf2c74a5a817",
+      "compressed_bytes": 792
+    },
+    "pretrained_embeddings/paper_v1/simsiam/imagenet10/balanced/test_data.pt": {
+      "bytes": 6657230,
+      "sha256": "c4e026819d0a55ccdf3d7ff0aa89a5a623d4c67bb78eb183ac9ab4684b29ace2",
+      "compressed_bytes": 6281308
+    },
+    "pretrained_embeddings/paper_v1/simsiam/imagenet10/balanced/test_labels.pt": {
+      "bytes": 105220,
+      "sha256": "0a02707262dc61e51f6d20fa03efd0851de4fc26e93226c610043394ac7400df",
+      "compressed_bytes": 793
+    },
+    "pretrained_embeddings/paper_v1/simsiam/imagenet10/imbalanced/train_data.pt": {
+      "bytes": 5074091,
+      "sha256": "8e83d78e880031c84d54116d6ac5801239e3a40cc32641aaeb910175003568e3",
+      "compressed_bytes": 4786866
+    },
+    "pretrained_embeddings/paper_v1/simsiam/imagenet10/imbalanced/train_labels.pt": {
+      "bytes": 80437,
+      "sha256": "5ba91cb9725bd6ad2875ee18cf61b0c13b028125938259b9dddb9e1a169a0020",
+      "compressed_bytes": 753
+    },
+    "pretrained_embeddings/paper_v1/simsiam/imagenet10/imbalanced/test_data.pt": {
+      "bytes": 5074086,
+      "sha256": "f8265097ed27fe5854984bb79ee28a20d4cfd7eaf3a269293e144a9b6333fd92",
+      "compressed_bytes": 4786567
+    },
+    "pretrained_embeddings/paper_v1/simsiam/imagenet10/imbalanced/test_labels.pt": {
+      "bytes": 80432,
+      "sha256": "d1d8ef7f42689c145b7cba2968aa43739e0748abd852af45b3434efaf5e111a6",
+      "compressed_bytes": 751
+    },
+    "pretrained_embeddings/paper_v1/mocov1/cifar10/balanced/train_data.pt": {
+      "bytes": 12801240,
+      "sha256": "e5430bba4b46d72c6089d0b9aae353fa275d157c551e3d719e0ae66ad035cb07",
+      "compressed_bytes": 11893312
+    },
+    "pretrained_embeddings/paper_v1/mocov1/cifar10/balanced/train_labels.pt": {
+      "bytes": 401230,
+      "sha256": "c2fb9db9198e7d9e7763ff0f9dc59fc44e0b530a940722c50324088ce35b37e3",
+      "compressed_bytes": 37652
+    },
+    "pretrained_embeddings/paper_v1/mocov1/cifar10/balanced/test_data.pt": {
+      "bytes": 2561230,
+      "sha256": "c8d50b7388e7cade441dd0914547fa3597615394bc14913c68732ba6498113a1",
+      "compressed_bytes": 2378934
+    },
+    "pretrained_embeddings/paper_v1/mocov1/cifar10/balanced/test_labels.pt": {
+      "bytes": 81220,
+      "sha256": "3c6aab96a81cda5772d73939e218227d35ee739ea4628e360f0446befee385bf",
+      "compressed_bytes": 8244
+    },
+    "pretrained_embeddings/paper_v1/mocov1/cifar10/imbalanced/train_data.pt": {
+      "bytes": 9811115,
+      "sha256": "42c4c6abf420f8916751549c17caca408c019d45e368afe5e4f5ac1b79f65710",
+      "compressed_bytes": 9114924
+    },
+    "pretrained_embeddings/paper_v1/mocov1/cifar10/imbalanced/train_labels.pt": {
+      "bytes": 307765,
+      "sha256": "0d12bbabf36459cb74a094cd7b48b96a69485ff46632e75312b0a05edc04feda",
+      "compressed_bytes": 28635
+    },
+    "pretrained_embeddings/paper_v1/mocov1/cifar10/imbalanced/test_data.pt": {
+      "bytes": 1962918,
+      "sha256": "f7f53fa2530f9535f421736ccb0783be6f791d8b2eb46f376a5d3a46a61a29e0",
+      "compressed_bytes": 1823030
+    },
+    "pretrained_embeddings/paper_v1/mocov1/cifar10/imbalanced/test_labels.pt": {
+      "bytes": 62448,
+      "sha256": "eab847f83541bebbf055e88fdd7489b1ad7e0ab26179a864fa841de159cd1630",
+      "compressed_bytes": 6390
+    },
+    "pretrained_embeddings/paper_v1/mocov1/cifar20/balanced/train_data.pt": {
+      "bytes": 25601240,
+      "sha256": "4f71c80b0a801907fd789f57048b25d33c33b054ae784238dd980947f090fc35",
+      "compressed_bytes": 23693830
+    },
+    "pretrained_embeddings/paper_v1/mocov1/cifar20/balanced/train_labels.pt": {
+      "bytes": 401230,
+      "sha256": "007090b416ad3a6d6965afa5d5559eac5f3b84020e99f0e2c25323caba34073f",
+      "compressed_bytes": 46091
+    },
+    "pretrained_embeddings/paper_v1/mocov1/cifar20/balanced/test_data.pt": {
+      "bytes": 5121230,
+      "sha256": "d7d7b68424de5ab467e5dc54a91822066fb33fd0194af78655af06a776ccf340",
+      "compressed_bytes": 4742705
+    },
+    "pretrained_embeddings/paper_v1/mocov1/cifar20/balanced/test_labels.pt": {
+      "bytes": 81220,
+      "sha256": "e4d4e57f470b85c36aba8016da1029214bf4cf78c68fe4662fe9c683208c7304",
+      "compressed_bytes": 10018
+    },
+    "pretrained_embeddings/paper_v1/mocov1/cifar20/imbalanced/train_data.pt": {
+      "bytes": 16811582,
+      "sha256": "f836659ad483e25d5e50a0a9f9b3cf2635e81abac0b301cba1bbb6a60a2510e7",
+      "compressed_bytes": 15559295
+    },
+    "pretrained_embeddings/paper_v1/mocov1/cifar20/imbalanced/train_labels.pt": {
+      "bytes": 264268,
+      "sha256": "ea1e6f3cafa70bac8bf947f417e9a161220ba3751b8fe3fdec45cfc3cf011023",
+      "compressed_bytes": 29706
+    },
+    "pretrained_embeddings/paper_v1/mocov1/cifar20/imbalanced/test_data.pt": {
+      "bytes": 3361847,
+      "sha256": "487bfed66a4a62fb2354d065e46943aadf1b147cd56df023053e4a432058e0f3",
+      "compressed_bytes": 3113096
+    },
+    "pretrained_embeddings/paper_v1/mocov1/cifar20/imbalanced/test_labels.pt": {
+      "bytes": 54085,
+      "sha256": "e522523c9bbb9c4c6863d32a38eefd183e02c47fb1d46d18282c4aabd1756c23",
+      "compressed_bytes": 6794
+    },
+    "pretrained_embeddings/paper_v1/mocov3/imagenet10/balanced/train_data.pt": {
+      "bytes": 6657195,
+      "sha256": "e694912dc71b8d59fadea2fea4c68050585851584d5ba2f62a3d23fe99fe5f0d",
+      "compressed_bytes": 6177016
+    },
+    "pretrained_embeddings/paper_v1/mocov3/imagenet10/balanced/train_labels.pt": {
+      "bytes": 53173,
+      "sha256": "0f224b09ea6da558814ab536d9130fab2e20924d2e1946ccf9b70a16e9bc14dd",
+      "compressed_bytes": 9692
+    },
+    "pretrained_embeddings/paper_v1/mocov3/imagenet10/balanced/test_data.pt": {
+      "bytes": 6657190,
+      "sha256": "48cd66cb4b0ec0f0f886942dbd119ac88112d072512f512839f2998b2a14ef81",
+      "compressed_bytes": 6177156
+    },
+    "pretrained_embeddings/paper_v1/mocov3/imagenet10/balanced/test_labels.pt": {
+      "bytes": 53168,
+      "sha256": "6c451dbe3b69d23b5099ca15c430070e6f1a1698aea967a79c82379cf23a404f",
+      "compressed_bytes": 9717
+    },
+    "pretrained_embeddings/paper_v1/mocov3/imagenet10/imbalanced/train_data.pt": {
+      "bytes": 5074091,
+      "sha256": "a7307ae1bfa8f733d8cb63cf890b78925f7f7b4e2fe7478e43e5ded9e7811018",
+      "compressed_bytes": 4707290
+    },
+    "pretrained_embeddings/paper_v1/mocov3/imagenet10/imbalanced/train_labels.pt": {
+      "bytes": 40821,
+      "sha256": "50fb95f8025e8b32292d4fd66399274263f16a1088e125b6bed7d8bd079960ea",
+      "compressed_bytes": 7432
+    },
+    "pretrained_embeddings/paper_v1/mocov3/imagenet10/imbalanced/test_data.pt": {
+      "bytes": 5074086,
+      "sha256": "006fb6c3c704b516eed2609cb888ecee68c2e417f899a3810de842a9286c99be",
+      "compressed_bytes": 4707701
+    },
+    "pretrained_embeddings/paper_v1/mocov3/imagenet10/imbalanced/test_labels.pt": {
+      "bytes": 40816,
+      "sha256": "4a8950f1a094f8ab35efa0b26c448aec76a263d1bcc58e569f4909ed77c233c5",
+      "compressed_bytes": 7468
+    }
+  },
+  "configurations": {
+    "byol/cifar10/balanced": {
+      "canonical_path": "pretrained_embeddings/paper_v1/byol/cifar10/balanced",
+      "local_path": "pretrained_embeddings/paper_v1/byol/cifar10/balanced",
+      "splits": {
+        "train": {
+          "shape": [
+            50000,
+            128
+          ],
+          "label_shape": [
+            50000
+          ],
+          "dtype": "torch.float32",
+          "label_dtype": "torch.int64",
+          "classes": 10,
+          "class_counts": {
+            "0": 5000,
+            "1": 5000,
+            "2": 5000,
+            "3": 5000,
+            "4": 5000,
+            "5": 5000,
+            "6": 5000,
+            "7": 5000,
+            "8": 5000,
+            "9": 5000
+          },
+          "norm_min": 0.049007706344127655,
+          "norm_mean": 0.11390206217765808,
+          "norm_max": 0.23737023770809174,
+          "norm_std": 0.016420502215623856,
+          "unit_norm_within_1e-4": 0.0,
+          "zero_norm_rows": 0,
+          "duplicate_feature_label_rows": 0
+        },
+        "test": {
+          "shape": [
+            10000,
+            128
+          ],
+          "label_shape": [
+            10000
+          ],
+          "dtype": "torch.float32",
+          "label_dtype": "torch.int64",
+          "classes": 10,
+          "class_counts": {
+            "0": 1000,
+            "1": 1000,
+            "2": 1000,
+            "3": 1000,
+            "4": 1000,
+            "5": 1000,
+            "6": 1000,
+            "7": 1000,
+            "8": 1000,
+            "9": 1000
+          },
+          "norm_min": 0.023824427276849747,
+          "norm_mean": 0.10383070260286331,
+          "norm_max": 0.20374128222465515,
+          "norm_std": 0.02067895233631134,
+          "unit_norm_within_1e-4": 0.0,
+          "zero_norm_rows": 0,
+          "duplicate_feature_label_rows": 0
+        }
+      },
+      "historical_args": [
+        "--dataset",
+        "reuters10k",
+        "--lr",
+        "0.002",
+        "--init_k",
+        "3",
+        "--train_cluster_net",
+        "25",
+        "--transform_input_data",
+        "None",
+        "--log_metrics_at_train",
+        "True",
+        "--offline",
+        "--prior_kappa",
+        "0.005",
+        "--alpha",
+        "10",
+        "--batch-size",
+        "256",
+        "--use_labels_for_eval",
+        "--save_checkpoints",
+        "false",
+        "--prior_sigma_scale",
+        "0.01",
+        "--prior_sigma_choice",
+        "isotropic",
+        "--n_sub",
+        "2",
+        "--freeze_mus_submus_after_splitmerge",
+        "2",
+        "--compute_params_every",
+        "1",
+        "--n_merge",
+        "4",
+        "--NIW_prior_nu",
+        "129",
+        "--max_epochs",
+        "200",
+        "--how_to_init_mu",
+        "kmeans",
+        "--how_to_init_mu_sub",
+        "kmeans",
+        "--split_merge_every_n_epochs",
+        "20"
+      ],
+      "evaluation_split": "test",
+      "paper_mean": {
+        "ACC": 0.84,
+        "NMI": 0.8,
+        "ARI": 0.75,
+        "K": 11.4
+      },
+      "paper_std": {
+        "ACC": 0.02,
+        "NMI": 0.01,
+        "ARI": 0.01,
+        "K": 0.55
+      },
+      "public_files": [
+        "train_data.pt",
+        "train_labels.pt",
+        "test_data.pt",
+        "test_labels.pt"
+      ]
+    },
+    "byol/cifar10/imbalanced": {
+      "canonical_path": "pretrained_embeddings/paper_v1/byol/cifar10/imbalanced",
+      "local_path": "pretrained_embeddings/paper_v1/byol/cifar10/imbalanced",
+      "splits": {
+        "train": {
+          "shape": [
+            38320,
+            128
+          ],
+          "label_shape": [
+            38320
+          ],
+          "dtype": "torch.float32",
+          "label_dtype": "torch.int64",
+          "classes": 10,
+          "class_counts": {
+            "0": 5000,
+            "1": 1058,
+            "2": 5000,
+            "3": 2341,
+            "4": 2191,
+            "5": 5000,
+            "6": 5000,
+            "7": 5000,
+            "8": 2730,
+            "9": 5000
+          },
+          "norm_min": 0.049007706344127655,
+          "norm_mean": 0.1140362098813057,
+          "norm_max": 0.23737023770809174,
+          "norm_std": 0.0167273860424757,
+          "unit_norm_within_1e-4": 0.0,
+          "zero_norm_rows": 0,
+          "duplicate_feature_label_rows": 0
+        },
+        "test": {
+          "shape": [
+            7663,
+            128
+          ],
+          "label_shape": [
+            7663
+          ],
+          "dtype": "torch.float32",
+          "label_dtype": "torch.int64",
+          "classes": 10,
+          "class_counts": {
+            "0": 1000,
+            "1": 211,
+            "2": 1000,
+            "3": 468,
+            "4": 438,
+            "5": 1000,
+            "6": 1000,
+            "7": 1000,
+            "8": 546,
+            "9": 1000
+          },
+          "norm_min": 0.02458636276423931,
+          "norm_mean": 0.10366465151309967,
+          "norm_max": 0.20374128222465515,
+          "norm_std": 0.020939160138368607,
+          "unit_norm_within_1e-4": 0.0,
+          "zero_norm_rows": 0,
+          "duplicate_feature_label_rows": 0
+        }
+      },
+      "historical_args": [
+        "--dataset",
+        "reuters10k",
+        "--lr",
+        "0.002",
+        "--init_k",
+        "3",
+        "--train_cluster_net",
+        "25",
+        "--transform_input_data",
+        "None",
+        "--log_metrics_at_train",
+        "True",
+        "--offline",
+        "--prior_kappa",
+        "0.005",
+        "--alpha",
+        "10",
+        "--batch-size",
+        "256",
+        "--use_labels_for_eval",
+        "--save_checkpoints",
+        "false",
+        "--prior_sigma_scale",
+        "0.01",
+        "--prior_sigma_choice",
+        "isotropic",
+        "--n_sub",
+        "2",
+        "--freeze_mus_submus_after_splitmerge",
+        "2",
+        "--compute_params_every",
+        "1",
+        "--n_merge",
+        "4",
+        "--NIW_prior_nu",
+        "129",
+        "--max_epochs",
+        "200",
+        "--how_to_init_mu",
+        "kmeans",
+        "--how_to_init_mu_sub",
+        "umap",
+        "--split_merge_every_n_epochs",
+        "20"
+      ],
+      "evaluation_split": "test",
+      "paper_mean": {
+        "ACC": 0.82,
+        "NMI": 0.8,
+        "ARI": 0.74,
+        "K": 10.2
+      },
+      "paper_std": {
+        "ACC": 0.02,
+        "NMI": 0.0,
+        "ARI": 0.01,
+        "K": 0.45
+      },
+      "public_files": [
+        "train_data.pt",
+        "train_labels.pt",
+        "test_data.pt",
+        "test_labels.pt"
+      ]
+    },
+    "simsiam/cifar20/balanced": {
+      "canonical_path": "pretrained_embeddings/paper_v1/simsiam/cifar20/balanced",
+      "local_path": "pretrained_embeddings/paper_v1/simsiam/cifar20/balanced",
+      "splits": {
+        "train": {
+          "shape": [
+            50000,
+            128
+          ],
+          "label_shape": [
+            50000
+          ],
+          "dtype": "torch.float32",
+          "label_dtype": "torch.int64",
+          "classes": 20,
+          "class_counts": {
+            "0": 2500,
+            "1": 2500,
+            "2": 2500,
+            "3": 2500,
+            "4": 2500,
+            "5": 2500,
+            "6": 2500,
+            "7": 2500,
+            "8": 2500,
+            "9": 2500,
+            "10": 2500,
+            "11": 2500,
+            "12": 2500,
+            "13": 2500,
+            "14": 2500,
+            "15": 2500,
+            "16": 2500,
+            "17": 2500,
+            "18": 2500,
+            "19": 2500
+          },
+          "norm_min": 0.03021290712058544,
+          "norm_mean": 0.0703260526061058,
+          "norm_max": 0.143890842795372,
+          "norm_std": 0.018709924072027206,
+          "unit_norm_within_1e-4": 0.0,
+          "zero_norm_rows": 0,
+          "duplicate_feature_label_rows": 5
+        },
+        "test": {
+          "shape": [
+            10000,
+            128
+          ],
+          "label_shape": [
+            10000
+          ],
+          "dtype": "torch.float32",
+          "label_dtype": "torch.int64",
+          "classes": 20,
+          "class_counts": {
+            "0": 500,
+            "1": 500,
+            "2": 500,
+            "3": 500,
+            "4": 500,
+            "5": 500,
+            "6": 500,
+            "7": 500,
+            "8": 500,
+            "9": 500,
+            "10": 500,
+            "11": 500,
+            "12": 500,
+            "13": 500,
+            "14": 500,
+            "15": 500,
+            "16": 500,
+            "17": 500,
+            "18": 500,
+            "19": 500
+          },
+          "norm_min": 0.025046801194548607,
+          "norm_mean": 0.06508325040340424,
+          "norm_max": 0.14767548441886902,
+          "norm_std": 0.019951315596699715,
+          "unit_norm_within_1e-4": 0.0,
+          "zero_norm_rows": 0,
+          "duplicate_feature_label_rows": 0
+        }
+      },
+      "historical_args": [
+        "--dataset",
+        "reuters10k",
+        "--lr",
+        "0.002",
+        "--init_k",
+        "3",
+        "--train_cluster_net",
+        "25",
+        "--transform_input_data",
+        "None",
+        "--log_metrics_at_train",
+        "True",
+        "--offline",
+        "--prior_kappa",
+        "0.005",
+        "--alpha",
+        "10",
+        "--batch-size",
+        "256",
+        "--use_labels_for_eval",
+        "--save_checkpoints",
+        "false",
+        "--prior_sigma_scale",
+        "0.01",
+        "--prior_sigma_choice",
+        "isotropic",
+        "--n_sub",
+        "2",
+        "--freeze_mus_submus_after_splitmerge",
+        "2",
+        "--compute_params_every",
+        "1",
+        "--n_merge",
+        "4",
+        "--NIW_prior_nu",
+        "140",
+        "--max_epochs",
+        "200",
+        "--how_to_init_mu",
+        "kmeans",
+        "--how_to_init_mu_sub",
+        "kmeans",
+        "--split_merge_every_n_epochs",
+        "20"
+      ],
+      "evaluation_split": "test",
+      "paper_mean": {
+        "ACC": 0.42,
+        "NMI": 0.49,
+        "ARI": 0.25,
+        "K": 18
+      },
+      "paper_std": {
+        "ACC": 0.02,
+        "NMI": 0.01,
+        "ARI": 0.01,
+        "K": 0.71
+      },
+      "public_files": [
+        "train_data.pt",
+        "train_labels.pt",
+        "test_data.pt",
+        "test_labels.pt"
+      ]
+    },
+    "simsiam/cifar20/imbalanced": {
+      "canonical_path": "pretrained_embeddings/paper_v1/simsiam/cifar20/imbalanced",
+      "local_path": "pretrained_embeddings/paper_v1/simsiam/cifar20/imbalanced",
+      "splits": {
+        "train": {
+          "shape": [
+            32832,
+            128
+          ],
+          "label_shape": [
+            32832
+          ],
+          "dtype": "torch.float32",
+          "label_dtype": "torch.int64",
+          "classes": 20,
+          "class_counts": {
+            "0": 2500,
+            "1": 805,
+            "2": 2500,
+            "3": 692,
+            "4": 2500,
+            "5": 2500,
+            "6": 787,
+            "7": 2500,
+            "8": 320,
+            "9": 659,
+            "10": 2500,
+            "11": 2500,
+            "12": 701,
+            "13": 2500,
+            "14": 2500,
+            "15": 671,
+            "16": 424,
+            "17": 2500,
+            "18": 273,
+            "19": 2500
+          },
+          "norm_min": 0.030302289873361588,
+          "norm_mean": 0.07090048491954803,
+          "norm_max": 0.143890842795372,
+          "norm_std": 0.019024264067411423,
+          "unit_norm_within_1e-4": 0.0,
+          "zero_norm_rows": 0,
+          "duplicate_feature_label_rows": 3
+        },
+        "test": {
+          "shape": [
+            6563,
+            128
+          ],
+          "label_shape": [
+            6563
+          ],
+          "dtype": "torch.float32",
+          "label_dtype": "torch.int64",
+          "classes": 20,
+          "class_counts": {
+            "0": 500,
+            "1": 161,
+            "2": 500,
+            "3": 138,
+            "4": 500,
+            "5": 500,
+            "6": 157,
+            "7": 500,
+            "8": 64,
+            "9": 131,
+            "10": 500,
+            "11": 500,
+            "12": 140,
+            "13": 500,
+            "14": 500,
+            "15": 134,
+            "16": 84,
+            "17": 500,
+            "18": 54,
+            "19": 500
+          },
+          "norm_min": 0.025046801194548607,
+          "norm_mean": 0.06562869995832443,
+          "norm_max": 0.14767548441886902,
+          "norm_std": 0.020404735580086708,
+          "unit_norm_within_1e-4": 0.0,
+          "zero_norm_rows": 0,
+          "duplicate_feature_label_rows": 0
+        }
+      },
+      "historical_args": [
+        "--dataset",
+        "reuters10k",
+        "--lr",
+        "0.002",
+        "--init_k",
+        "3",
+        "--train_cluster_net",
+        "25",
+        "--transform_input_data",
+        "None",
+        "--log_metrics_at_train",
+        "True",
+        "--offline",
+        "--prior_kappa",
+        "0.005",
+        "--alpha",
+        "10",
+        "--batch-size",
+        "256",
+        "--use_labels_for_eval",
+        "--save_checkpoints",
+        "false",
+        "--prior_sigma_scale",
+        "0.01",
+        "--prior_sigma_choice",
+        "isotropic",
+        "--n_sub",
+        "2",
+        "--freeze_mus_submus_after_splitmerge",
+        "2",
+        "--compute_params_every",
+        "1",
+        "--n_merge",
+        "4",
+        "--NIW_prior_nu",
+        "140",
+        "--max_epochs",
+        "200",
+        "--how_to_init_mu",
+        "kmeans",
+        "--how_to_init_mu_sub",
+        "kmeans",
+        "--split_merge_every_n_epochs",
+        "20"
+      ],
+      "evaluation_split": "test",
+      "paper_mean": {
+        "ACC": 0.52,
+        "NMI": 0.52,
+        "ARI": 0.31,
+        "K": 12.4
+      },
+      "paper_std": {
+        "ACC": 0.01,
+        "NMI": 0.01,
+        "ARI": 0.02,
+        "K": 0.55
+      },
+      "public_files": [
+        "train_data.pt",
+        "train_labels.pt",
+        "test_data.pt",
+        "test_labels.pt"
+      ]
+    },
+    "simsiam/imagenet10/balanced": {
+      "canonical_path": "pretrained_embeddings/paper_v1/simsiam/imagenet10/balanced",
+      "local_path": "pretrained_embeddings/paper_v1/simsiam/imagenet10/balanced",
+      "splits": {
+        "train": {
+          "shape": [
+            13000,
+            128
+          ],
+          "label_shape": [
+            13000
+          ],
+          "dtype": "torch.float32",
+          "label_dtype": "torch.int64",
+          "classes": 10,
+          "class_counts": {
+            "0": 1300,
+            "1": 1300,
+            "2": 1300,
+            "3": 1300,
+            "4": 1300,
+            "5": 1300,
+            "6": 1300,
+            "7": 1300,
+            "8": 1300,
+            "9": 1300
+          },
+          "norm_min": 0.020093372091650963,
+          "norm_mean": 0.06228769198060036,
+          "norm_max": 15.029646873474121,
+          "norm_std": 0.41881227493286133,
+          "unit_norm_within_1e-4": 0.0,
+          "zero_norm_rows": 0,
+          "duplicate_feature_label_rows": 0
+        },
+        "test": {
+          "shape": [
+            13000,
+            128
+          ],
+          "label_shape": [
+            13000
+          ],
+          "dtype": "torch.float32",
+          "label_dtype": "torch.int64",
+          "classes": 10,
+          "class_counts": {
+            "0": 1300,
+            "1": 1300,
+            "2": 1300,
+            "3": 1300,
+            "4": 1300,
+            "5": 1300,
+            "6": 1300,
+            "7": 1300,
+            "8": 1300,
+            "9": 1300
+          },
+          "norm_min": 0.020093372091650963,
+          "norm_mean": 0.06228769198060036,
+          "norm_max": 15.029646873474121,
+          "norm_std": 0.41881227493286133,
+          "unit_norm_within_1e-4": 0.0,
+          "zero_norm_rows": 0,
+          "duplicate_feature_label_rows": 0
+        }
+      },
+      "historical_args": [
+        "--dataset",
+        "reuters10k",
+        "--lr",
+        "0.002",
+        "--init_k",
+        "3",
+        "--train_cluster_net",
+        "25",
+        "--transform_input_data",
+        "None",
+        "--log_metrics_at_train",
+        "True",
+        "--offline",
+        "--prior_kappa",
+        "0.005",
+        "--alpha",
+        "10",
+        "--batch-size",
+        "256",
+        "--use_labels_for_eval",
+        "--save_checkpoints",
+        "false",
+        "--prior_sigma_scale",
+        "0.005",
+        "--prior_sigma_choice",
+        "isotropic",
+        "--n_sub",
+        "2",
+        "--freeze_mus_submus_after_splitmerge",
+        "2",
+        "--compute_params_every",
+        "1",
+        "--n_merge",
+        "4",
+        "--NIW_prior_nu",
+        "129",
+        "--max_epochs",
+        "400",
+        "--how_to_init_mu",
+        "kmeans",
+        "--how_to_init_mu_sub",
+        "kmeans",
+        "--split_merge_every_n_epochs",
+        "20"
+      ],
+      "evaluation_split": "train",
+      "paper_mean": {
+        "ACC": 0.97,
+        "NMI": 0.93,
+        "ARI": 0.93,
+        "K": 10
+      },
+      "paper_std": {
+        "ACC": 0.0,
+        "NMI": 0.0,
+        "ARI": 0.0,
+        "K": 0.0
+      },
+      "public_files": [
+        "train_data.pt",
+        "train_labels.pt",
+        "test_data.pt",
+        "test_labels.pt"
+      ]
+    },
+    "simsiam/imagenet10/imbalanced": {
+      "canonical_path": "pretrained_embeddings/paper_v1/simsiam/imagenet10/imbalanced",
+      "local_path": "pretrained_embeddings/paper_v1/simsiam/imagenet10/imbalanced",
+      "splits": {
+        "train": {
+          "shape": [
+            9908,
+            128
+          ],
+          "label_shape": [
+            9908
+          ],
+          "dtype": "torch.float32",
+          "label_dtype": "torch.int64",
+          "classes": 10,
+          "class_counts": {
+            "0": 1300,
+            "1": 580,
+            "2": 1300,
+            "3": 1300,
+            "4": 1300,
+            "5": 348,
+            "6": 1300,
+            "7": 1300,
+            "8": 497,
+            "9": 683
+          },
+          "norm_min": 0.020093372091650963,
+          "norm_mean": 0.05533163994550705,
+          "norm_max": 15.029646873474121,
+          "norm_std": 0.3774849474430084,
+          "unit_norm_within_1e-4": 0.0,
+          "zero_norm_rows": 0,
+          "duplicate_feature_label_rows": 0
+        },
+        "test": {
+          "shape": [
+            9908,
+            128
+          ],
+          "label_shape": [
+            9908
+          ],
+          "dtype": "torch.float32",
+          "label_dtype": "torch.int64",
+          "classes": 10,
+          "class_counts": {
+            "0": 1300,
+            "1": 580,
+            "2": 1300,
+            "3": 1300,
+            "4": 1300,
+            "5": 348,
+            "6": 1300,
+            "7": 1300,
+            "8": 497,
+            "9": 683
+          },
+          "norm_min": 0.02029653638601303,
+          "norm_mean": 0.05071538686752319,
+          "norm_max": 15.029646873474121,
+          "norm_std": 0.3021553158760071,
+          "unit_norm_within_1e-4": 0.0,
+          "zero_norm_rows": 0,
+          "duplicate_feature_label_rows": 0
+        }
+      },
+      "historical_args": [
+        "--dataset",
+        "reuters10k",
+        "--lr",
+        "0.002",
+        "--init_k",
+        "3",
+        "--train_cluster_net",
+        "25",
+        "--transform_input_data",
+        "None",
+        "--log_metrics_at_train",
+        "True",
+        "--offline",
+        "--prior_kappa",
+        "0.005",
+        "--alpha",
+        "10",
+        "--batch-size",
+        "256",
+        "--use_labels_for_eval",
+        "--save_checkpoints",
+        "false",
+        "--prior_sigma_scale",
+        "0.001",
+        "--subcluster_loss",
+        "KL_GMM_2",
+        "--prior_sigma_choice",
+        "isotropic",
+        "--n_sub",
+        "2",
+        "--freeze_mus_submus_after_splitmerge",
+        "2",
+        "--compute_params_every",
+        "1",
+        "--n_merge",
+        "4",
+        "--NIW_prior_nu",
+        "129",
+        "--max_epochs",
+        "400",
+        "--how_to_init_mu",
+        "kmeans",
+        "--how_to_init_mu_sub",
+        "kmeans",
+        "--split_merge_every_n_epochs",
+        "20"
+      ],
+      "evaluation_split": "train",
+      "paper_mean": {
+        "ACC": 0.95,
+        "NMI": 0.92,
+        "ARI": 0.92,
+        "K": 10
+      },
+      "paper_std": {
+        "ACC": 0.02,
+        "NMI": 0.01,
+        "ARI": 0.02,
+        "K": 0.71
+      },
+      "public_files": [
+        "train_data.pt",
+        "train_labels.pt",
+        "test_data.pt",
+        "test_labels.pt"
+      ]
+    },
+    "mocov1/cifar10/balanced": {
+      "canonical_path": "pretrained_embeddings/paper_v1/mocov1/cifar10/balanced",
+      "local_path": "pretrained_embeddings/paper_v1/mocov1/cifar10/balanced",
+      "splits": {
+        "train": {
+          "shape": [
+            50000,
+            64
+          ],
+          "label_shape": [
+            50000
+          ],
+          "dtype": "torch.float32",
+          "label_dtype": "torch.int64",
+          "classes": 10,
+          "class_counts": {
+            "0": 5000,
+            "1": 5000,
+            "2": 5000,
+            "3": 5000,
+            "4": 5000,
+            "5": 5000,
+            "6": 5000,
+            "7": 5000,
+            "8": 5000,
+            "9": 5000
+          },
+          "norm_min": 0.46220463514328003,
+          "norm_mean": 0.932896614074707,
+          "norm_max": 1.9626837968826294,
+          "norm_std": 0.1429768055677414,
+          "unit_norm_within_1e-4": 0.00039999998989515007,
+          "zero_norm_rows": 0,
+          "duplicate_feature_label_rows": 0
+        },
+        "test": {
+          "shape": [
+            10000,
+            64
+          ],
+          "label_shape": [
+            10000
+          ],
+          "dtype": "torch.float32",
+          "label_dtype": "torch.int64",
+          "classes": 10,
+          "class_counts": {
+            "0": 1000,
+            "1": 1000,
+            "2": 1000,
+            "3": 1000,
+            "4": 1000,
+            "5": 1000,
+            "6": 1000,
+            "7": 1000,
+            "8": 1000,
+            "9": 1000
+          },
+          "norm_min": 0.42441612482070923,
+          "norm_mean": 0.883973240852356,
+          "norm_max": 1.7764360904693604,
+          "norm_std": 0.14265787601470947,
+          "unit_norm_within_1e-4": 0.00039999998989515007,
+          "zero_norm_rows": 0,
+          "duplicate_feature_label_rows": 0
+        }
+      },
+      "historical_args": [
+        "--dataset",
+        "reuters10k",
+        "--lr",
+        "0.002",
+        "--init_k",
+        "3",
+        "--train_cluster_net",
+        "25",
+        "--transform_input_data",
+        "None",
+        "--log_metrics_at_train",
+        "True",
+        "--offline",
+        "--prior_kappa",
+        "0.005",
+        "--alpha",
+        "10",
+        "--batch-size",
+        "256",
+        "--use_labels_for_eval",
+        "--save_checkpoints",
+        "false",
+        "--prior_sigma_scale",
+        "15",
+        "--prior_sigma_choice",
+        "isotropic",
+        "--n_sub",
+        "2",
+        "--freeze_mus_submus_after_splitmerge",
+        "2",
+        "--compute_params_every",
+        "1",
+        "--n_merge",
+        "4",
+        "--NIW_prior_nu",
+        "65",
+        "--max_epochs",
+        "200",
+        "--how_to_init_mu",
+        "kmeans",
+        "--how_to_init_mu_sub",
+        "umap",
+        "--split_merge_every_n_epochs",
+        "20"
+      ],
+      "evaluation_split": "test",
+      "paper_mean": {
+        "ACC": 0.81,
+        "NMI": 0.7,
+        "ARI": 0.65,
+        "K": 10
+      },
+      "paper_std": {
+        "ACC": 0.0,
+        "NMI": 0.0,
+        "ARI": 0.0,
+        "K": 0.0
+      },
+      "public_files": [
+        "train_data.pt",
+        "train_labels.pt",
+        "test_data.pt",
+        "test_labels.pt"
+      ]
+    },
+    "mocov1/cifar10/imbalanced": {
+      "canonical_path": "pretrained_embeddings/paper_v1/mocov1/cifar10/imbalanced",
+      "local_path": "pretrained_embeddings/paper_v1/mocov1/cifar10/imbalanced",
+      "splits": {
+        "train": {
+          "shape": [
+            38320,
+            64
+          ],
+          "label_shape": [
+            38320
+          ],
+          "dtype": "torch.float32",
+          "label_dtype": "torch.int64",
+          "classes": 10,
+          "class_counts": {
+            "0": 5000,
+            "1": 1058,
+            "2": 5000,
+            "3": 2341,
+            "4": 2191,
+            "5": 5000,
+            "6": 5000,
+            "7": 5000,
+            "8": 2730,
+            "9": 5000
+          },
+          "norm_min": 0.46220463514328003,
+          "norm_mean": 0.929553747177124,
+          "norm_max": 1.9626837968826294,
+          "norm_std": 0.1407778412103653,
+          "unit_norm_within_1e-4": 0.0003653444582596421,
+          "zero_norm_rows": 0,
+          "duplicate_feature_label_rows": 0
+        },
+        "test": {
+          "shape": [
+            7663,
+            64
+          ],
+          "label_shape": [
+            7663
+          ],
+          "dtype": "torch.float32",
+          "label_dtype": "torch.int64",
+          "classes": 10,
+          "class_counts": {
+            "0": 1000,
+            "1": 211,
+            "2": 1000,
+            "3": 468,
+            "4": 438,
+            "5": 1000,
+            "6": 1000,
+            "7": 1000,
+            "8": 546,
+            "9": 1000
+          },
+          "norm_min": 0.4757032096385956,
+          "norm_mean": 0.8807657361030579,
+          "norm_max": 1.7764360904693604,
+          "norm_std": 0.14109645783901215,
+          "unit_norm_within_1e-4": 0.00039149157237261534,
+          "zero_norm_rows": 0,
+          "duplicate_feature_label_rows": 0
+        }
+      },
+      "historical_args": [
+        "--dataset",
+        "reuters10k",
+        "--lr",
+        "0.002",
+        "--init_k",
+        "3",
+        "--train_cluster_net",
+        "25",
+        "--transform_input_data",
+        "None",
+        "--log_metrics_at_train",
+        "True",
+        "--offline",
+        "--prior_kappa",
+        "0.005",
+        "--alpha",
+        "10",
+        "--batch-size",
+        "256",
+        "--use_labels_for_eval",
+        "--save_checkpoints",
+        "false",
+        "--prior_sigma_scale",
+        "10",
+        "--prior_sigma_choice",
+        "isotropic",
+        "--n_sub",
+        "2",
+        "--freeze_mus_submus_after_splitmerge",
+        "2",
+        "--compute_params_every",
+        "1",
+        "--n_merge",
+        "4",
+        "--NIW_prior_nu",
+        "65",
+        "--max_epochs",
+        "200",
+        "--how_to_init_mu",
+        "kmeans",
+        "--how_to_init_mu_sub",
+        "umap",
+        "--split_merge_every_n_epochs",
+        "20"
+      ],
+      "evaluation_split": "test",
+      "paper_mean": {
+        "ACC": 0.73,
+        "NMI": 0.65,
+        "ARI": 0.58,
+        "K": 11
+      },
+      "paper_std": {
+        "ACC": 0.01,
+        "NMI": 0.01,
+        "ARI": 0.0,
+        "K": 0.0
+      },
+      "public_files": [
+        "train_data.pt",
+        "train_labels.pt",
+        "test_data.pt",
+        "test_labels.pt"
+      ]
+    },
+    "mocov1/cifar20/balanced": {
+      "canonical_path": "pretrained_embeddings/paper_v1/mocov1/cifar20/balanced",
+      "local_path": "pretrained_embeddings/paper_v1/mocov1/cifar20/balanced",
+      "splits": {
+        "train": {
+          "shape": [
+            50000,
+            128
+          ],
+          "label_shape": [
+            50000
+          ],
+          "dtype": "torch.float32",
+          "label_dtype": "torch.int64",
+          "classes": 20,
+          "class_counts": {
+            "0": 2500,
+            "1": 2500,
+            "2": 2500,
+            "3": 2500,
+            "4": 2500,
+            "5": 2500,
+            "6": 2500,
+            "7": 2500,
+            "8": 2500,
+            "9": 2500,
+            "10": 2500,
+            "11": 2500,
+            "12": 2500,
+            "13": 2500,
+            "14": 2500,
+            "15": 2500,
+            "16": 2500,
+            "17": 2500,
+            "18": 2500,
+            "19": 2500
+          },
+          "norm_min": 0.8343964219093323,
+          "norm_mean": 1.891489028930664,
+          "norm_max": 4.294379711151123,
+          "norm_std": 0.24306480586528778,
+          "unit_norm_within_1e-4": 0.0,
+          "zero_norm_rows": 0,
+          "duplicate_feature_label_rows": 5
+        },
+        "test": {
+          "shape": [
+            10000,
+            128
+          ],
+          "label_shape": [
+            10000
+          ],
+          "dtype": "torch.float32",
+          "label_dtype": "torch.int64",
+          "classes": 20,
+          "class_counts": {
+            "0": 500,
+            "1": 500,
+            "2": 500,
+            "3": 500,
+            "4": 500,
+            "5": 500,
+            "6": 500,
+            "7": 500,
+            "8": 500,
+            "9": 500,
+            "10": 500,
+            "11": 500,
+            "12": 500,
+            "13": 500,
+            "14": 500,
+            "15": 500,
+            "16": 500,
+            "17": 500,
+            "18": 500,
+            "19": 500
+          },
+          "norm_min": 0.8008579611778259,
+          "norm_mean": 1.7646753787994385,
+          "norm_max": 3.7001452445983887,
+          "norm_std": 0.23900176584720612,
+          "unit_norm_within_1e-4": 0.0,
+          "zero_norm_rows": 0,
+          "duplicate_feature_label_rows": 0
+        }
+      },
+      "historical_args": [
+        "--dataset",
+        "reuters10k",
+        "--lr",
+        "0.002",
+        "--init_k",
+        "3",
+        "--train_cluster_net",
+        "25",
+        "--transform_input_data",
+        "None",
+        "--log_metrics_at_train",
+        "True",
+        "--offline",
+        "--prior_kappa",
+        "0.005",
+        "--alpha",
+        "10",
+        "--batch-size",
+        "256",
+        "--use_labels_for_eval",
+        "--save_checkpoints",
+        "false",
+        "--prior_sigma_scale",
+        "0.005",
+        "--prior_sigma_choice",
+        "isotropic",
+        "--n_sub",
+        "2",
+        "--freeze_mus_submus_after_splitmerge",
+        "2",
+        "--compute_params_every",
+        "1",
+        "--n_merge",
+        "4",
+        "--NIW_prior_nu",
+        "140",
+        "--max_epochs",
+        "200",
+        "--how_to_init_mu",
+        "kmeans",
+        "--how_to_init_mu_sub",
+        "kmeans",
+        "--split_merge_every_n_epochs",
+        "20"
+      ],
+      "evaluation_split": "test",
+      "paper_mean": {
+        "ACC": 0.42,
+        "NMI": 0.42,
+        "ARI": 0.26,
+        "K": 17.8
+      },
+      "paper_std": {
+        "ACC": 0.02,
+        "NMI": 0.01,
+        "ARI": 0.01,
+        "K": 1.3
+      },
+      "public_files": [
+        "train_data.pt",
+        "train_labels.pt",
+        "test_data.pt",
+        "test_labels.pt"
+      ]
+    },
+    "mocov1/cifar20/imbalanced": {
+      "canonical_path": "pretrained_embeddings/paper_v1/mocov1/cifar20/imbalanced",
+      "local_path": "pretrained_embeddings/paper_v1/mocov1/cifar20/imbalanced",
+      "splits": {
+        "train": {
+          "shape": [
+            32832,
+            128
+          ],
+          "label_shape": [
+            32832
+          ],
+          "dtype": "torch.float32",
+          "label_dtype": "torch.int64",
+          "classes": 20,
+          "class_counts": {
+            "0": 2500,
+            "1": 805,
+            "2": 2500,
+            "3": 692,
+            "4": 2500,
+            "5": 2500,
+            "6": 787,
+            "7": 2500,
+            "8": 320,
+            "9": 659,
+            "10": 2500,
+            "11": 2500,
+            "12": 701,
+            "13": 2500,
+            "14": 2500,
+            "15": 671,
+            "16": 424,
+            "17": 2500,
+            "18": 273,
+            "19": 2500
+          },
+          "norm_min": 0.9488638043403625,
+          "norm_mean": 1.8928966522216797,
+          "norm_max": 4.294379711151123,
+          "norm_std": 0.25205257534980774,
+          "unit_norm_within_1e-4": 0.0,
+          "zero_norm_rows": 0,
+          "duplicate_feature_label_rows": 3
+        },
+        "test": {
+          "shape": [
+            6563,
+            128
+          ],
+          "label_shape": [
+            6563
+          ],
+          "dtype": "torch.float32",
+          "label_dtype": "torch.int64",
+          "classes": 20,
+          "class_counts": {
+            "0": 500,
+            "1": 161,
+            "2": 500,
+            "3": 138,
+            "4": 500,
+            "5": 500,
+            "6": 157,
+            "7": 500,
+            "8": 64,
+            "9": 131,
+            "10": 500,
+            "11": 500,
+            "12": 140,
+            "13": 500,
+            "14": 500,
+            "15": 134,
+            "16": 84,
+            "17": 500,
+            "18": 54,
+            "19": 500
+          },
+          "norm_min": 0.8008579611778259,
+          "norm_mean": 1.7689385414123535,
+          "norm_max": 3.7001452445983887,
+          "norm_std": 0.24765115976333618,
+          "unit_norm_within_1e-4": 0.0,
+          "zero_norm_rows": 0,
+          "duplicate_feature_label_rows": 0
+        }
+      },
+      "historical_args": [
+        "--dataset",
+        "reuters10k",
+        "--lr",
+        "0.002",
+        "--init_k",
+        "3",
+        "--train_cluster_net",
+        "25",
+        "--transform_input_data",
+        "None",
+        "--log_metrics_at_train",
+        "True",
+        "--offline",
+        "--prior_kappa",
+        "0.005",
+        "--alpha",
+        "10",
+        "--batch-size",
+        "256",
+        "--use_labels_for_eval",
+        "--save_checkpoints",
+        "false",
+        "--prior_sigma_scale",
+        "0.005",
+        "--prior_sigma_choice",
+        "isotropic",
+        "--n_sub",
+        "2",
+        "--freeze_mus_submus_after_splitmerge",
+        "2",
+        "--compute_params_every",
+        "1",
+        "--n_merge",
+        "4",
+        "--NIW_prior_nu",
+        "140",
+        "--max_epochs",
+        "200",
+        "--how_to_init_mu",
+        "kmeans",
+        "--how_to_init_mu_sub",
+        "kmeans",
+        "--split_merge_every_n_epochs",
+        "20"
+      ],
+      "evaluation_split": "test",
+      "paper_mean": {
+        "ACC": 0.52,
+        "NMI": 0.47,
+        "ARI": 0.35,
+        "K": 12.4
+      },
+      "paper_std": {
+        "ACC": 0.02,
+        "NMI": 0.01,
+        "ARI": 0.01,
+        "K": 0.55
+      },
+      "public_files": [
+        "train_data.pt",
+        "train_labels.pt",
+        "test_data.pt",
+        "test_labels.pt"
+      ]
+    },
+    "mocov3/imagenet10/balanced": {
+      "canonical_path": "pretrained_embeddings/paper_v1/mocov3/imagenet10/balanced",
+      "local_path": "pretrained_embeddings/paper_v1/mocov3/imagenet10/balanced",
+      "splits": {
+        "train": {
+          "shape": [
+            13000,
+            128
+          ],
+          "label_shape": [
+            13000
+          ],
+          "dtype": "torch.float32",
+          "label_dtype": "torch.float32",
+          "classes": 10,
+          "class_counts": {
+            "0": 1300,
+            "1": 1300,
+            "2": 1300,
+            "3": 1300,
+            "4": 1300,
+            "5": 1300,
+            "6": 1300,
+            "7": 1300,
+            "8": 1300,
+            "9": 1300
+          },
+          "norm_min": 5.073972225189209,
+          "norm_mean": 12.701708793640137,
+          "norm_max": 44.581790924072266,
+          "norm_std": 4.209023475646973,
+          "unit_norm_within_1e-4": 0.0,
+          "zero_norm_rows": 0,
+          "duplicate_feature_label_rows": 0
+        },
+        "test": {
+          "shape": [
+            13000,
+            128
+          ],
+          "label_shape": [
+            13000
+          ],
+          "dtype": "torch.float32",
+          "label_dtype": "torch.float32",
+          "classes": 10,
+          "class_counts": {
+            "0": 1300,
+            "1": 1300,
+            "2": 1300,
+            "3": 1300,
+            "4": 1300,
+            "5": 1300,
+            "6": 1300,
+            "7": 1300,
+            "8": 1300,
+            "9": 1300
+          },
+          "norm_min": 5.073972225189209,
+          "norm_mean": 12.701708793640137,
+          "norm_max": 44.58174133300781,
+          "norm_std": 4.209023475646973,
+          "unit_norm_within_1e-4": 0.0,
+          "zero_norm_rows": 0,
+          "duplicate_feature_label_rows": 0
+        }
+      },
+      "historical_args": [
+        "--dataset",
+        "reuters10k",
+        "--lr",
+        "0.002",
+        "--init_k",
+        "3",
+        "--train_cluster_net",
+        "25",
+        "--transform_input_data",
+        "None",
+        "--log_metrics_at_train",
+        "True",
+        "--offline",
+        "--prior_kappa",
+        "0.005",
+        "--alpha",
+        "10",
+        "--batch-size",
+        "128",
+        "--use_labels_for_eval",
+        "--save_checkpoints",
+        "false",
+        "--prior_sigma_scale",
+        "0.3",
+        "--prior_sigma_choice",
+        "isotropic",
+        "--n_sub",
+        "2",
+        "--freeze_mus_submus_after_splitmerge",
+        "2",
+        "--compute_params_every",
+        "1",
+        "--n_merge",
+        "4",
+        "--NIW_prior_nu",
+        "129",
+        "--max_epochs",
+        "200",
+        "--how_to_init_mu",
+        "kmeans",
+        "--how_to_init_mu_sub",
+        "kmeans",
+        "--split_merge_every_n_epochs",
+        "20"
+      ],
+      "evaluation_split": "train",
+      "paper_mean": {
+        "ACC": 0.66,
+        "NMI": 0.61,
+        "ARI": 0.51,
+        "K": 10.4
+      },
+      "paper_std": {
+        "ACC": 0.01,
+        "NMI": 0.0,
+        "ARI": 0.0,
+        "K": 0.55
+      },
+      "public_files": [
+        "train_data.pt",
+        "train_labels.pt",
+        "test_data.pt",
+        "test_labels.pt"
+      ]
+    },
+    "mocov3/imagenet10/imbalanced": {
+      "canonical_path": "pretrained_embeddings/paper_v1/mocov3/imagenet10/imbalanced",
+      "local_path": "pretrained_embeddings/paper_v1/mocov3/imagenet10/imbalanced",
+      "splits": {
+        "train": {
+          "shape": [
+            9908,
+            128
+          ],
+          "label_shape": [
+            9908
+          ],
+          "dtype": "torch.float32",
+          "label_dtype": "torch.float32",
+          "classes": 10,
+          "class_counts": {
+            "0": 1300,
+            "1": 580,
+            "2": 1300,
+            "3": 1300,
+            "4": 1300,
+            "5": 348,
+            "6": 1300,
+            "7": 1300,
+            "8": 497,
+            "9": 683
+          },
+          "norm_min": 5.457595348358154,
+          "norm_mean": 12.422274589538574,
+          "norm_max": 44.581790924072266,
+          "norm_std": 3.7654128074645996,
+          "unit_norm_within_1e-4": 0.0,
+          "zero_norm_rows": 0,
+          "duplicate_feature_label_rows": 0
+        },
+        "test": {
+          "shape": [
+            9908,
+            128
+          ],
+          "label_shape": [
+            9908
+          ],
+          "dtype": "torch.float32",
+          "label_dtype": "torch.float32",
+          "classes": 10,
+          "class_counts": {
+            "0": 1300,
+            "1": 580,
+            "2": 1300,
+            "3": 1300,
+            "4": 1300,
+            "5": 348,
+            "6": 1300,
+            "7": 1300,
+            "8": 497,
+            "9": 683
+          },
+          "norm_min": 5.073972225189209,
+          "norm_mean": 12.44624137878418,
+          "norm_max": 44.58174133300781,
+          "norm_std": 3.8387749195098877,
+          "unit_norm_within_1e-4": 0.0,
+          "zero_norm_rows": 0,
+          "duplicate_feature_label_rows": 0
+        }
+      },
+      "historical_args": [
+        "--dataset",
+        "reuters10k",
+        "--lr",
+        "0.002",
+        "--init_k",
+        "3",
+        "--train_cluster_net",
+        "25",
+        "--transform_input_data",
+        "None",
+        "--log_metrics_at_train",
+        "True",
+        "--offline",
+        "--prior_kappa",
+        "0.005",
+        "--alpha",
+        "10",
+        "--batch-size",
+        "128",
+        "--use_labels_for_eval",
+        "--save_checkpoints",
+        "false",
+        "--prior_sigma_scale",
+        "0.3",
+        "--prior_sigma_choice",
+        "isotropic",
+        "--n_sub",
+        "2",
+        "--freeze_mus_submus_after_splitmerge",
+        "2",
+        "--compute_params_every",
+        "1",
+        "--n_merge",
+        "4",
+        "--NIW_prior_nu",
+        "129",
+        "--max_epochs",
+        "200",
+        "--how_to_init_mu",
+        "kmeans",
+        "--how_to_init_mu_sub",
+        "kmeans",
+        "--split_merge_every_n_epochs",
+        "20"
+      ],
+      "evaluation_split": "train",
+      "paper_mean": {
+        "ACC": 0.64,
+        "NMI": 0.58,
+        "ARI": 0.47,
+        "K": 8.8
+      },
+      "paper_std": {
+        "ACC": 0.0,
+        "NMI": 0.01,
+        "ARI": 0.02,
+        "K": 0.45
+      },
+      "public_files": [
+        "train_data.pt",
+        "train_labels.pt",
+        "test_data.pt",
+        "test_labels.pt"
+      ]
+    }
+  },
+  "notes": "Reference metrics are the rounded values reported in the paper. Historical training seeds are unavailable. ImageNet-100 is not included in this embedding package."
+}

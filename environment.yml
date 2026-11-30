@@ -1,0 +1,7 @@
+name: deepdp-tgmm
+channels:
+  - conda-forge
+dependencies:
+  - python=3.9
+  - pip=23.3.2
+# Activate the environment and follow the README to install PyTorch and requirements.
